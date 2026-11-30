@@ -13,8 +13,58 @@
   </header>
 
   <main>
+<main>
 
-    <!-- FORSIDE: 1) Infotekst + 2) Gi en gave -->
+  <div class="top">
+
+      <aside class="donate-card" id="stott-oss" aria-labelledby="stott-tittel">
+          <h2 id="stott-tittel">Gi en gave</h2>
+
+          <fieldset class="amounts">
+
+            <div class="amount-grid">
+              <label class="amount">
+                <input type="radio" name="belop" value="100">
+                <span>100 kr</span>
+              </label>
+              <label class="amount">
+                <input type="radio" name="belop" value="250" checked>
+                <span>250 kr</span>
+              </label>
+              <label class="amount">
+                <input type="radio" name="belop" value="500">
+                <span>500 kr</span>
+              </label>
+
+              <div class="amount amount-own">
+                <input type="radio" name="belop" value="annet" id="belop-annet">
+                <label for="belop-annet" class="own-label">Velg beløp selv</label>
+
+                <div class="own-field">
+                  <input type="number" id="custom-belop" min="1" step="1"
+                        inputmode="numeric" aria-label="Skriv inn beløp i kroner">
+                  <span class="own-unit">kr.</span>
+                </div>
+              </div>
+            </div>
+          </fieldset>
+
+          <a class="btn-vipps" id="vipps-btn" href="#">
+            <span id="vipps-tekst">Gi 25 kr med Vipps</span>
+          </a>
+          
+          <p>
+            Vi drives på frivillig basis, uten administrasjonskostnader. 
+          </p>
+
+
+      
+      </aside>
+
+    <section class="mainPicture">
+      <img class="gatebarnImg" src="/img/gatebarn.jpg" alt="bilde av gatebarn i tanzania som går">
+    </section>
+
     <section class="hero">
       <div class="container hero-grid">
 
@@ -56,46 +106,12 @@
           </div>
         </div>
         
-        <aside class="donate-card" id="stott-oss" aria-labelledby="stott-tittel">
-          <h2 id="stott-tittel">Gi en gave</h2>
 
-          <p>
-            Hver krone går uavkortet til arbeidet i Mwanza. Vi drives på frivillig basis, uten administrasjonskostnader.
-          </p>
-
-          <dl class="give-list">
-            <div>
-              <dt>Vipps</dt>
-              <dd>
-                <span id="vipps-nr">123456789</span>
-                <button type="button" class="copy" data-copy="vipps-nr">Kopier</button>
-              </dd>
-            </div>
-
-            <div>
-              <dt>Bankkonto</dt>
-              <dd>
-                <span id="konto-nr">123456789</span>
-                <button type="button" class="copy" data-copy="konto-nr">Kopier</button>
-              </dd>
-            </div>
-          </dl>
-
-          <p class="card-reg">
-            Registrert i Enhetsregisteret og Frivillighetsregisteret.<br>
-            Org.nr. <!-- TODO: fyll inn organisasjonsnummer -->XXX XXX XXX
-          </p>
-
-          <div class="img-placeholder img-qr" role="img" aria-label="Plassholder for Vipps QR-kode">
-            <span>Vipps QR-kode</span>
-          </div>
-
-          <a class="btn btn-block" id="vipps-btn" href="#">Gi 250 kr med Vipps</a>
-          <!-- TODO: Bytt href over med ekte Vipps-lenke -->
-        </aside>
 
       </div>
     </section>
+
+  </div>
 
     <!-- PROSJEKTENE -->
     <section class="projects" id="prosjekter">
