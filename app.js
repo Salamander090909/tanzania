@@ -10,9 +10,9 @@ app.use(express.static("public"));
 
 app.get('/', (req, res) => {
   res.render('index', {
-    vipps: '12345',            // bytt til ekte Vipps-nummer
-    konto: '1234.56.78901',    // bytt til ekte kontonummer
-    vippsLenke: '#'            // evt. lenke til Vipps-innsamling
+    title: 'Støtt helsearbeid i Tanzania | Friends of TRHM Norway',
+    description: 'Gi en gave via Vipps til Tanzania Rural Health Movement i Mwanza. Pengene går uavkortet til akuttjenester, gatebarn og helsestasjon.',
+    path: req.path
   });
 });
 

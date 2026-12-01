@@ -3,11 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Friends of Tanzania Rural Health Movement Norway</title>
-  <meta name="description" content="FTRHMN er en frivillig, ideell organisasjon som samler inn midler til akutthjelp, helsestasjon, klinikk og gatebarn i Mwanza, Tanzania.">
+
+  <title><%= title %></title>
+  <meta name="description" content="<%= description %>">
+  <link rel="canonical" href="https://friendsoftrhm<%= path %>">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#ffffff">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nb_NO">
+  <meta property="og:site_name" content="Friends of TRHM Norway">
+  <meta property="og:title" content="<%= title %>">
+  <meta property="og:description" content="<%= description %>">
+  <meta property="og:url" content="https://friendsoftrhm.com<%= path %>">
+  <meta property="og:image" content="https://friendsoftrhm/img/og-bilde.jpg">
+  <meta property="og:image:alt" content="Barn og helsearbeidere i Mwanza, Tanzania">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon.ico">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/main.css">
   <script src="/js/main.js" defer></script>
+
+  <% if (typeof jsonld !== 'undefined') { %>
+  <script type="application/ld+json"><%- JSON.stringify(jsonld) %></script>
+  <% } %>
 </head>
