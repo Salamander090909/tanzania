@@ -1,217 +1,265 @@
 <%- include("./partials/head.ejs") %>
 <body>
+  <a class="skip-link" href="#main">Hopp til innhold</a>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="/">FTRHMN</a>
-      <nav aria-label="Hovedmeny">
-        <a href="#prosjekter">Prosjektene</a>
+      <a class="brand" href="/" aria-label="Friends of Tanzania Rural Health Movement Norway">
+        <span class="brand-name">
+          <strong>FRIENDS OF TRHM</strong>
+          <small>Norway</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Hovedmeny">
+        <a href="#prosjekter">Arbeidet</a>
         <a href="#om-oss">Om oss</a>
-        <a class="btn btn-small" href="#stott-oss">Gi en gave</a>
+        <a class="nav-donate" href="#stott-oss">Støtt arbeidet <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
 
-  <main>
-<main>
+  <main id="main">
+    <!-- HERO / DONASJON -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-image" aria-hidden="true">
+        <img src="/img/raphealny-africa-2179608.jpg" alt="">
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
 
-  <div class="top">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <h1 id="hero-title">Helsehjelp når hvert minutt teller.</h1>
+          <p class="hero-intro">
+            Sammen kan vi støtte lokale helsetjenester som når mennesker som ellers kan stå uten hjelp.
+            Din gave går til arbeidet til Tanzania Rural Health Movement (TRHM) i Mwanza.
+          </p>
 
-      <aside class="donate-card" id="stott-oss" aria-labelledby="stott-tittel">
-          <h2 id="stott-tittel">Gi en gave</h2>
+          <div class="hero-actions">
+            <a class="button button-light" href="#prosjekter">Se hva støtten går til <span aria-hidden="true">↓</span></a>
+            <a class="hero-text-link" href="https://tanzaniaruralhealth.or.tz/" target="_blank" rel="noopener noreferrer">
+              Besøk TRHM <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+        </div>
+
+        <aside class="donate-card" id="stott-oss" aria-labelledby="donate-title">
+          <div class="donate-card-heading">
+            <h2 id="donate-title">Gi en gave</h2>
+            <p>Velg et gaveforslag. Du bekrefter selve beløpet i Vipps.</p>
+          </div>
 
           <fieldset class="amounts">
-
+            <legend>Velg gavebeløp</legend>
             <div class="amount-grid">
-              <label class="amount">
+              <label class="amount-option">
                 <input type="radio" name="belop" value="100">
-                <span>100 kr</span>
+                <span>100 <small>kr</small></span>
               </label>
-              <label class="amount">
+              <label class="amount-option">
                 <input type="radio" name="belop" value="250" checked>
-                <span>250 kr</span>
+                <span>250 <small>kr</small></span>
               </label>
-              <label class="amount">
+              <label class="amount-option">
                 <input type="radio" name="belop" value="500">
-                <span>500 kr</span>
+                <span>500 <small>kr</small></span>
               </label>
+              <label class="amount-option amount-custom-option">
+                <input type="radio" name="belop" value="custom" id="belop-annet">
+                <span>Annet beløp</span>
+              </label>
+            </div>
 
-              <div class="amount amount-own">
-                <input type="radio" name="belop" value="annet" id="belop-annet">
-                <label for="belop-annet" class="own-label">Velg beløp selv</label>
-
-                <div class="own-field">
-                  <input type="number" id="custom-belop" min="1" step="1"
-                        inputmode="numeric" aria-label="Skriv inn beløp i kroner">
-                  <span class="own-unit">kr.</span>
-                </div>
+            <div class="custom-amount" id="custom-amount-wrap" hidden>
+              <label for="custom-belop">Skriv inn ønsket beløp</label>
+              <div class="custom-input-wrap">
+                <input
+                  type="number"
+                  id="custom-belop"
+                  min="1"
+                  max="1000000"
+                  step="1"
+                  inputmode="numeric"
+                  placeholder="For eksempel 750"
+                >
+                <span>kr</span>
               </div>
             </div>
           </fieldset>
 
-          <a class="btn-vipps" id="vipps-btn" href="#">
-            <span id="vipps-tekst">Gi 25 kr med Vipps</span>
+          <p class="selected-amount" id="selected-amount" aria-live="polite">Du har valgt 250 kr.</p>
+
+          <a
+            class="vipps-button"
+            id="vipps-btn"
+            href="#"
+            data-vipps-url="https://qr.vipps.no/donations/DITT_VIPPSNUMMER?reference=ftrhmn-nettside"
+          >
+            <span class="vipps-button-text" id="vipps-tekst">Fortsett til Vipps</span>
+            <span class="button-arrow" aria-hidden="true">↗</span>
           </a>
-          
-          <p>
-            Vi drives på frivillig basis, uten administrasjonskostnader. 
+
+          <p class="donate-disclaimer">
+            Beløpet velges og bekreftes i Vipps. Vi drives uten administrasjonskostnader, alle pengene går til saken.
           </p>
+        </aside>
+      </div>
 
-
-      
-      </aside>
-
-    <section class="mainPicture">
-      <img class="gatebarnImg" src="/img/gatebarn.jpg" alt="bilde av gatebarn i tanzania som går">
     </section>
 
-    <section class="hero">
-      <div class="container hero-grid">
-
-        <div class="hero-text">
-          <h1>Helsehjelp når hvert minutt teller</h1>
-          <p class="lead">
-            I Mwanza i Tanzania får mennesker akutt helsehjelp fordi lokale ildsjeler har bygget det opp selv.
-            Gaven din går uavkortet til arbeidet til
-            <a href="https://tanzaniaruralhealth.or.tz/" target="_blank" rel="noopener noreferrer">Tanzania Rural Health Movement</a> (TRHM).
-          </p>
-
-          <figure class="hero-figure">
-            <img class="photo" src="/img/20240302_101612.jpg" alt="TRHMs ambulanse i Mwanza med barn og voksne samlet rundt bilen">
-            <!-- TODO: Legg til figcaption med en konkret, sann bildetekst, f.eks. hva bildet viser og når det ble tatt -->
-          </figure>
-
-          <p>
-            TRHM drives av tanzanianske ildsjeler som i mer enn ti år har bygget opp grunnleggende helsetjenester for befolkningen i Mwanza:
-          </p>
-          <ul class="service-list">
-            <li><strong>Akuttjenester:</strong> trente førstehjelpere ved ulykker og sykdom (slik WHO anbefaler) og et eget nødnummer alle kan ringe.</li>
-            <li><strong>Gatebarn:</strong> gratis helsehjelp, mat og undervisning.</li>
-            <li><strong>Helsestasjon:</strong> fødsler, vaksiner og oppfølging av foreldre og barn.</li>
-            <li><strong>Klinikk:</strong> tjenester i skjæringspunktet mellom norsk legevakt, fastlegekontor og forebyggende helsetjenester.</li>
-          </ul>
-
-          <p>
-            Tjenester vi i Norge tar som en selvfølge, som ambulansehjelp ved akutt sykdom eller skade, er ikke en selvfølge i Mwanza.
-          </p>
-
-          <div class="trust-note">
-            <h2>Hvorfor kan du stole på oss?</h2>
-            <p>
-              Initiativtakeren til Friends of Tanzania Rural Health Movement Norway (FTRHMN) besøkte TRHM i 2024 og 2025, har støttet dem i flere år og sitter i styret deres. Gjennom innsyn i økonomien vet vi at TRHM er bunnsolid og ærlig, og at alt som doneres brukes til beste for brukerne.
-            </p>
-            <p>
-              FTRHMN er registrert i Enhetsregisteret og Frivillighetsregisteret, har egen bankkonto og Vipps. Vi garanterer at ingen penger brukes til annet enn direkte overføring til TRHM eller til prosjekter som er avtalt med TRHM.
-            </p>
+    <!-- KORT INTRODUKSJON -->
+    <section class="intro-section section" id="introduksjon">
+      <div class="container intro-grid">
+        <div class="intro-image-wrap">
+          <img
+            class="intro-image"
+            src="/img/20240302_101612.jpg"
+            alt="TRHMs ambulanse i Mwanza med barn og voksne samlet rundt bilen"
+            loading="lazy"
+          >
+          <div class="image-caption">
+            <span>Bilde fra forige tur til Mwanza</span>
           </div>
         </div>
-        
 
-
+        <div class="intro-copy">
+          <h2>Helsehjelp skal ikke være utenfor rekkevidde.</h2>
+          <p>
+            I Mwanza er ikke tjenester vi tar som en selvfølge i Norge, som rask hjelp ved akutt sykdom eller skade, alltid tilgjengelige. Tanzania Rural Health Movement arbeider for å gjøre helsehjelp mer tilgjengelig for mennesker som trenger den.
+          </p>
+          <p>
+            TRHM er en tanzaniansk organisasjon med lokal forankring. De utvikler løsninger sammen med lokalsamfunnene, fra førstehjelp og akuttrespons til helsehjelp for barn og familier.
+          </p>
+          <a class="text-link" href="https://tanzaniaruralhealth.or.tz/" target="_blank" rel="noopener noreferrer">
+            Les mer om Tanzania Rural Health Movement <span aria-hidden="true">↗</span>
+          </a>
+        </div>
       </div>
+
     </section>
 
-  </div>
-
-    <!-- PROSJEKTENE -->
-    <section class="projects" id="prosjekter">
+    <!-- PROSJEKTER -->
+    <section class="projects-section section" id="prosjekter">
       <div class="container">
-        <h2>De fire hovedprosjektene til Tanzania Rural Health Movement (TRHM)</h2>
+        <div class="section-heading">
+          <div>
+            <h2>Fire viktige deler av arbeidet.</h2>
+          </div>
+          <p class="section-heading-intro">
+            TRHM jobber på flere nivåer for å gjøre helsehjelp mer tilgjengelig. Her er noen av områdene FTRHMN ønsker å støtte.
+          </p>
+        </div>
 
         <div class="project-grid">
-
-          <article class="project" id="akuttjenester">
-            <div class="img-placeholder img-card" role="img" aria-label="Plassholder for bilde av akuttjenester">
-              <span>Bilde: akuttjenester</span>
-            </div>
+          <article class="project-card" id="akuttjenester">
             <h3>Akuttjenester</h3>
-            <p>TRHM tilbyr lokale førstehjelpere som motorsykkeltaxi-sjåfører og politi, trent av TRHM, som akutthjelpere ved ulykker og sykdom. Det hele styres fra en døgnåpen nødsentral på TRHMs klinikk. Målet er raskere hjelp når hvert minutt teller. Slike tjenester tilbys ikke som en del av det offentlige helsesystemet i Tanzania.</p>
-            <a class="more" href="#">Les mer om akuttjenestene</a>
+            <p>
+              TRHM trener lokale førstehjelpere, blant annet motorsykkeltaxi-sjåfører og politi, til å gi hjelp ved ulykker og sykdom. Arbeidet kobles til en døgnåpen nødsentral som skal bidra til raskere respons.
+            </p>
+            <a class="project-link" href="https://mwanzaems.or.tz/" target="_blank" rel="noopener noreferrer">
+              Les om Mwanza EMS <span aria-hidden="true">↗</span>
+            </a>
           </article>
 
-          <article class="project" id="gatebarn">
-            <div class="img-placeholder img-card" role="img" aria-label="Plassholder for bilde av gatebarn-prosjektet">
-              <span>Bilde: gatebarn</span>
-            </div>
+          <article class="project-card" id="gatebarn">
             <h3>Gatebarn</h3>
-            <p>Det er mange barn som lever på gata i Mwanza. TRHM har kontakt med alle, og tilbyr dem helsetjenester, som sårbehandling og psykisk helsehjelp, mat og opplæring i personlig hygiene etc. Siden 2015 har TRHM nådd tusenvis av sårbare barn, og også en del eldre som bor på gata.</p>
-            <a class="more" href="#">Les mer om gatebarn-prosjektet</a>
+            <p>
+              Gjennom Street Medicine-prosjektet får barn og andre som lever på gata tilgang til helsehjelp, sårbehandling, støtte, mat og opplæring i personlig hygiene.
+            </p>
+            <a class="project-link" href="https://streetmedicine.mitzkits.co.tz/" target="_blank" rel="noopener noreferrer">
+              Les om Street Medicine <span aria-hidden="true">↗</span>
+            </a>
           </article>
 
-          <article class="project" id="helsestasjon">
-            <div class="img-placeholder img-card" role="img" aria-label="Plassholder for bilde av helsestasjonen">
-              <span>Bilde: helsestasjon</span>
-            </div>
+          <article class="project-card" id="helsestasjon">
             <h3>Helsestasjon</h3>
-            <p>På TRHMs klinikk tilbys svangerskapsomsorg, vaksinering, vekstkontroll, ernæringsveiledning og familieplanlegging, slik at foreldre og barn får en god start.</p>
-            <a class="more" href="#">Les mer om helsestasjonen</a>
+            <p>
+              På klinikken tilbys blant annet svangerskapsomsorg, vaksinering, vekstkontroll, ernæringsveiledning og familieplanlegging. Målet er å gi foreldre og barn en bedre start.
+            </p>
+            <a class="project-link" href="#klinikken">
+              Les om klinikken <span aria-hidden="true">↓</span>
+            </a>
           </article>
 
-          <article class="project" id="klinikken">
-            <div class="img-placeholder img-card" role="img" aria-label="Plassholder for bilde av klinikken">
-              <span>Bilde: klinikken</span>
-            </div>
-            <h3>Klinikken</h3>
-            <p>Klinikken heter Bisou Bailey Medical Dispensary og ligger i Nyasaka, Mwanza. Den har vært i drift siden 2021 og tilbyr legekonsultasjon, laboratorium, apotek, ultralyd og mor-barn-tjenester under ett tak. Den er døgnåpen og bemannes av leger, sykepleiere, helsefagarbeidere og laboratorietekniker. Den tilbyr også småkirurgi og fødestue. Klinikken utvides stadig, og et nytt bygg er under oppføring i 2026.</p>
-            <a class="more" href="#">Les mer om klinikken</a>
+          <article class="project-card" id="klinikken">
+            <h3>Bisou Bailey-klinikken</h3>
+            <p>
+              Bisou Bailey Medical Dispensary ligger i Nyasaka i Mwanza. Klinikken tilbyr blant annet legekonsultasjoner, laboratorietjenester, apotek, ultralyd og tjenester for mor og barn.
+            </p>
+            <a class="project-link" href="https://bisoubaileymedical.or.tz/" target="_blank" rel="noopener noreferrer">
+              Besøk klinikkens nettside <span aria-hidden="true">↗</span>
+            </a>
           </article>
-
         </div>
       </div>
     </section>
 
-    <!-- REISEN I MARS 2027 -->
-    <section class="trip" id="reisen">
-      <div class="container">
-        <h2>Vi reiser til Mwanza i mars 2027</h2>
-        <p>
-          13 nordmenn reiser til Mwanza for å være på klinikken til TRHM i åtte dager og se arbeidet på nært hold. Vi tar med medisinsk utstyr, og vi planlegger flere prosjekter som vi vil jobbe med når vi er der, både opp mot <a href="#gatebarn">gatebarna</a> og en kampanje mot krybbedød på <a href="#helsestasjon">helsestasjonen</a>.
-        </p>
-        <a class="btn" href="#stott-oss">Gi en gave</a>
+    <!-- REISE / MARS 2027 -->
+    <section class="visit-section section" id="reisen">
+      <div class="container visit-grid">
+        <div class="visit-copy">
+          <h2>Vi reiser for å lære, bidra og se arbeidet på nært hold.</h2>
+          <p>
+            I mars 2027 reiser 13 nordmenn til Mwanza for å besøke TRHM og være på klinikken i åtte dager. Vi tar med medisinsk utstyr og planlegger å jobbe med flere prosjekter sammen med organisasjonen.
+          </p>
+          <p>
+            Blant planene er arbeid rettet mot gatebarna og en kampanje mot krybbedød i samarbeid med helsestasjonen.
+          </p>
+          <a class="button button-light" href="#main">Støtt arbeidet <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="visit-card">
+          <strong class="visit-month">MARS</strong>
+          <strong class="visit-year">2027</strong>
+          <span class="visit-divider"></span>
+          <p>13 personer<br>8 dager i Mwanza</p>
+        </div>
       </div>
     </section>
 
-    <!-- OM OSS -->
-    <section class="about" id="om-oss">
+    <!-- OM OSS / TILLIT -->
+    <section class="about-section section" id="om-oss">
       <div class="container about-grid">
-        <div>
-          <h2>Om oss</h2>
+        <div class="about-copy">
+          <h2>Vi ønsker å styrke arbeidet som allerede finnes.</h2>
           <p>
-            Vi ble etablert i november 2026. Emil Iversen har besøkt TRHM i Mwanza to ganger, sitter i styret i TRHM og er veldig engasjert i deres arbeid. Når 12 venner, kolleger, familie og andre ville være med på besøk til TRHM i Mwanza i 2027, meldte behovet for å starte en norsk frivillig og veldedig organisasjon til støtte for TRHM seg.
+            Friends of Tanzania Rural Health Movement Norway (FTRHMN) ble etablert i november 2026. Initiativtakeren, Emil Iversen, har besøkt TRHM i Mwanza to ganger, støttet arbeidet over flere år og sitter i styret i TRHM.
           </p>
           <p>
-            Vi startet FTRHMN fordi flere skal få muligheten til å støtte TRHM og få innsyn i det fantastiske arbeidet de gjør. Vi tror på hjelp til selvhjelp: TRHM er tanzaniansk og lokalt forankret, og vi vil styrke det flotte arbeidet de allerede gjør, ikke erstatte det.
+            Da venner, kolleger og familie ønsket å bli med på et besøk til TRHM i 2027, oppsto behovet for en norsk frivillig organisasjon som kan samle inn penger og gjøre det enklere for flere å støtte arbeidet.
           </p>
           <p>
-            Formålet er helt klart: Bidra med innsamling av midler til TRHM, enten for å donere penger direkte, eller for å samle inn til spesifikke prosjekter, etter avtale med TRHM.
+            Vi tror på hjelp til selvhjelp. TRHM er tanzaniansk og lokalt forankret. Vår rolle er å støtte og styrke det gode arbeidet de allerede gjør, ikke å erstatte det.
           </p>
           <p>
-            Det er etablert et styre, bestående av Linn Vevatne, Guro Kristoffersen, Mikkel Kristoffersen og Emil Iversen. Det føres regnskap og alle midler benyttes uavkortet til formålet.
-          </p>
-          <p>
-            Linn, Guro og Emil kjenner hverandre fra ungdomstiden, og grunnlaget for deres engasjement for denne type arbeid ble lagt da de var sammen i Zimbabwe i 1998.
+            Styret består av Linn Vevatne, Guro Kristoffersen, Mikkel Kristoffersen og Emil Iversen. Det føres regnskap, og midlene brukes til direkte overføring til TRHM eller prosjekter som er avtalt med dem.
           </p>
         </div>
-        <div class="img-placeholder img-portrait" role="img" aria-label="Plassholder for bilde av styret">
-          <span>Bilde: styret</span>
-        </div>
+
+        <aside class="trust-card">
+          <h3>Vi skal være tydelige på hvor pengene går.</h3>
+          <p>
+            FTRHMN er registrert i Enhetsregisteret og Frivillighetsregisteret, og har egen bankkonto og Vipps. Organisasjonen drives på frivillig basis uten administrasjonskostnader.
+          </p>
+          <div class="trust-divider"></div>
+          <p class="trust-small">
+            Innsamlede midler går uavkortet til TRHM eller til prosjekter som er avtalt med TRHM.
+          </p>
+        </aside>
       </div>
     </section>
 
-    <!-- AVSLUTTENDE OPPFORDRING -->
-    <section class="closing">
-      <div class="container">
-        <h2>Vær med og gjør forskjellen</h2>
-        <p>Hver krone går uavkortet til arbeidet i Mwanza.</p>
-        <a class="btn" href="#stott-oss">Gi en gave</a>
+    <!-- SISTE OPPFORDRING -->
+    <section class="closing-section">
+      <div class="container closing-inner">
+        <h2>En gave kan være med på å bringe hjelpen nærmere.</h2>
+        <p>Støtt det lokale helsearbeidet til Tanzania Rural Health Movement i Mwanza.</p>
+        <a class="button button-orange" href="#main">Gi en gave <span aria-hidden="true">↗</span></a>
       </div>
     </section>
-
   </main>
 
   <%- include("./partials/footer.ejs") %>
-
-
-
+  <script src="/js/donation.js" defer></script>
 </body>
 </html>
