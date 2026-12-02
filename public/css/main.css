@@ -102,9 +102,6 @@ p {
   left: 0;
   width: 100%;
   color: var(--white);
-  border-bottom: 1px solid white;
-  background-color: rgba(0, 0, 0, 0.321);
-  backdrop-filter: blur(10px);
 }
 
 .header-inner {
@@ -223,7 +220,7 @@ p {
 .hero-overlay {
   z-index: -1;
   background: #000000;
-  background: linear-gradient(131deg, rgba(0, 0, 0, 0.707) 25%, rgba(79, 79, 79, 0.121) 100%);
+  background: linear-gradient(131deg, rgba(0, 0, 0, 0.395) 25%, rgba(79, 79, 79, 0.121) 100%);
 }
 
 .hero-layout {
