@@ -220,7 +220,7 @@ p {
 .hero-overlay {
   z-index: -1;
   background: #000000;
-  background: linear-gradient(131deg, rgba(0, 0, 0, 0.395) 25%, rgba(79, 79, 79, 0.121) 100%);
+  background: linear-gradient(131deg, rgba(0, 0, 0, 0.331) 15%, rgba(79, 79, 79, 0) 100%);
 }
 
 .hero-layout {
@@ -238,7 +238,7 @@ p {
 }
 
 #hero-title {
-  max-width: 10ch;
+  max-width: 12ch;
 }
 
 .eyebrow {

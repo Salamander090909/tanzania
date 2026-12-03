@@ -10,7 +10,7 @@ app.use(express.static("public"));
 
 app.get('/', (req, res) => {
   res.render('index', {
-    title: 'Støtt helsearbeid i Tanzania | Friends of TRHM Norway',
+    title: 'Friends of TRHM',
     description: 'Gi en gave via Vipps til Tanzania Rural Health Movement i Mwanza. Pengene går uavkortet til akuttjenester, gatebarn og helsestasjon.',
     path: req.path
   });
