@@ -81,3 +81,17 @@
 
   updateDonationChoice();
 })();
+
+const copyBtn = document.getElementById('copy-kontonr');
+if (copyBtn) {
+  copyBtn.addEventListener('click', async () => {
+    const nr = document.getElementById('kontonr').textContent.replace(/\s/g, '');
+    try {
+      await navigator.clipboard.writeText(nr);
+      copyBtn.textContent = 'Kopiert!';
+      setTimeout(() => (copyBtn.textContent = 'Kopier'), 2000);
+    } catch (e) {
+      copyBtn.textContent = 'Kopier manuelt';
+    }
+  });
+}

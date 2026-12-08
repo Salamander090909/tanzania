@@ -152,6 +152,7 @@ p {
   font-size: 11px;
   letter-spacing: 0.13em;
   text-transform: uppercase;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .main-nav {
@@ -267,7 +268,7 @@ p {
   margin-bottom: 22px;
   color: var(--white);
   font-size: clamp(3.2rem, 5.6vw, 5.6rem);
-  font-weight: 800;
+  font-weight: 600;
   line-height: 0.99;
 }
 
@@ -424,7 +425,7 @@ p {
 .amounts legend {
   margin-bottom: 11px;
   padding: 0;
-  color: rgba(255, 255, 255, 0.88);
+  color: rgb(255, 255, 255);
   font-size: 12px;
   font-weight: 700;
 }
@@ -1058,6 +1059,32 @@ p {
 
 .site-footer a {
   color: var(--white);
+}
+
+.bank-transfer dd {
+  margin: 0;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.bank-transfer dt {
+  font-size: 0.8rem;
+  opacity: 0.7;
+  margin-top: 0.5rem;
+  color: white;
+}
+
+.copy-btn {
+  font-size: 0.85rem;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid white;
+  border-radius: 10px;
+  background: transparent;
+  cursor: pointer;
+  color: white;
 }
 
 /* Responsive */
