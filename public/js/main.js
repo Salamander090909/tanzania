@@ -69,7 +69,7 @@
 
     if (!configuredVippsUrl) {
       event.preventDefault();
-      window.alert('Legg inn din ekte Vipps-donasjonslenke i data-vipps-url på knappen før du publiserer nettsiden.');
+      window.alert('Lenken fører ikke til vipps enda');
       return;
     }
 
