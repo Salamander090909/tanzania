@@ -81,6 +81,13 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   transform: translateY(0);
 }
 
+.divider {
+  border: 1px solid rgba(0, 0, 0, 0.235);
+  width: 100%;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
 h1, h2, h3, p {
   margin-top: 0;
 }
@@ -102,6 +109,28 @@ p {
   left: 0;
   width: 100%;
   color: var(--white);
+}
+
+.les-mer {
+  width: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 8px;
+  color: var(--white);
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.07);
+  border: 3px solid rgba(255, 255, 255, 0.24);
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.les-mer:hover {
+  transform: translateY(-3px);
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.5);
 }
 
 .header-inner {
@@ -229,7 +258,6 @@ p {
   grid-template-columns: minmax(0, 1fr) minmax(360px, 430px);
   align-items: center;
   gap: clamp(44px, 7vw, 100px);
-  padding-top: 118px;
   padding-bottom: 76px;
 }
 
@@ -388,9 +416,6 @@ p {
   -webkit-backdrop-filter: blur(16px);
 }
 
-.donate-card-heading {
-  margin-bottom: 23px;
-}
 
 .card-eyebrow {
   margin-bottom: 12px;
@@ -406,6 +431,10 @@ p {
   font-size: clamp(27px, 2.4vw, 34px);
   font-weight: 800;
   line-height: 1.12;
+}
+
+.donate-card h3 {
+  font-size: 21px;
 }
 
 .donate-card-heading > p:last-child {
@@ -995,7 +1024,6 @@ p {
 }
 
 .trust-card h3 {
-  margin-bottom: 13px;
   color: var(--ink);
   font-size: 25px;
   font-weight: 800;
@@ -1076,6 +1104,7 @@ p {
   margin-top: 0.5rem;
   color: white;
 }
+
 
 .copy-btn {
   font-size: 0.85rem;

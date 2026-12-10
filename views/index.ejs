@@ -23,7 +23,7 @@
     <!-- HERO / DONASJON -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-image" aria-hidden="true">
-        <img src="/img/gatebarnNærBild.jpg" alt="">
+        <img src="/img/gatebarnNærBild.jpg" alt="splittet bakgrunn">
       </div>
       <div class="hero-overlay" aria-hidden="true"></div>
 
@@ -43,75 +43,76 @@
           </div>
 
         </div>
-
-        <aside class="donate-card" id="stott-oss" aria-labelledby="donate-title">
-          <div class="donate-card-heading">
-            <h2 id="donate-title">Gi en gave</h2>
-            <p>Velg et gaveforslag. Du bekrefter selve beløpet i Vipps.</p>
-          </div>
-
-          <fieldset class="amounts">
-            <legend>Velg gavebeløp</legend>
-            <div class="amount-grid">
-              <label class="amount-option">
-                <input type="radio" name="belop" value="100">
-                <span>100 <small>kr</small></span>
-              </label>
-              <label class="amount-option">
-                <input type="radio" name="belop" value="250" checked>
-                <span>250 <small>kr</small></span>
-              </label>
-              <label class="amount-option">
-                <input type="radio" name="belop" value="500">
-                <span>500 <small>kr</small></span>
-              </label>
-              <label class="amount-option amount-custom-option">
-                <input type="radio" name="belop" value="custom" id="belop-annet">
-                <span>Annet beløp</span>
-              </label>
+        <div class="right-side">
+          <aside class="donate-card" id="stott-oss" aria-labelledby="donate-title">
+            <div class="donate-card-heading">
+              <h2 id="donate-title">Gi en gave</h2>
             </div>
-
-            <div class="custom-amount" id="custom-amount-wrap" hidden>
-              <label for="custom-belop">Skriv inn ønsket beløp</label>
-              <div class="custom-input-wrap">
-                <input
-                  type="number"
-                  id="custom-belop"
-                  min="1"
-                  max="1000000"
-                  step="1"
-                  inputmode="numeric"
-                  placeholder="For eksempel 750"
-                >
-                <span>kr</span>
+    
+            <fieldset class="amounts">
+              <legend>Velg gavebeløp</legend>
+              <div class="amount-grid">
+                <label class="amount-option">
+                  <input type="radio" name="belop" value="100">
+                  <span>100 <small>kr</small></span>
+                </label>
+                <label class="amount-option">
+                  <input type="radio" name="belop" value="250" checked>
+                  <span>250 <small>kr</small></span>
+                </label>
+                <label class="amount-option">
+                  <input type="radio" name="belop" value="500">
+                  <span>500 <small>kr</small></span>
+                </label>
+                <label class="amount-option amount-custom-option">
+                  <input type="radio" name="belop" value="custom" id="belop-annet">
+                  <span>Annet beløp</span>
+                </label>
               </div>
+    
+              <div class="custom-amount" id="custom-amount-wrap" hidden>
+                <label for="custom-belop">Skriv inn ønsket beløp</label>
+                <div class="custom-input-wrap">
+                  <input
+                    type="number"
+                    id="custom-belop"
+                    min="1"
+                    max="1000000"
+                    step="1"
+                    inputmode="numeric"
+                    placeholder="For eksempel 750"
+                  >
+                  <span>kr</span>
+                </div>
+              </div>
+            </fieldset>
+    
+            <p class="selected-amount" id="selected-amount" aria-live="polite">Du har valgt 250 kr.</p>
+    
+            <a
+              class="vipps-button"
+              id="vipps-btn"
+              href="#"
+              data-vipps-url="https://qr.vipps.no/donations/DITT_VIPPSNUMMER?reference=ftrhmn-nettside"
+            >
+              <span class="vipps-button-text" id="vipps-tekst">Fortsett til Vipps</span>
+              <span class="button-arrow" aria-hidden="true"></span>
+            </a>
+    
+            <div class="bank-transfer">
+                <dt>Kontonummer</dt>
+                <dd>
+                  <span id="kontonr">1234 56 78901</span>
+                  <button type="button" class="copy-btn" id="copy-kontonr">Kopier</button>
+                </dd>
             </div>
-          </fieldset>
 
-          <p class="selected-amount" id="selected-amount" aria-live="polite">Du har valgt 250 kr.</p>
-
-          <a
-            class="vipps-button"
-            id="vipps-btn"
-            href="#"
-            data-vipps-url="https://qr.vipps.no/donations/DITT_VIPPSNUMMER?reference=ftrhmn-nettside"
-          >
-            <span class="vipps-button-text" id="vipps-tekst">Fortsett til Vipps</span>
-            <span class="button-arrow" aria-hidden="true"></span>
-          </a>
-
-          <p class="donate-disclaimer">
-            Beløpet velges og bekreftes i Vipps. Vi drives uten administrasjonskostnader, alle pengene går til saken.
-          </p>
-
-          <div class="bank-transfer">
-              <dt>Kontonummer</dt>
-              <dd>
-                <span id="kontonr">1234 56 78901</span>
-                <button type="button" class="copy-btn" id="copy-kontonr">Kopier</button>
-              </dd>
-          </div>
-        </aside>
+            <div class="divider"></div>
+            
+            <h3>Vi skal være tydelige på hvor pengene går.</h3>
+            <a class="les-mer" href="#om-oss">Les mer her</a>
+          </aside>
+        </div>
       </div>
 
     </section>
@@ -244,14 +245,11 @@
           </p>
         </div>
 
-        <aside class="trust-card">
+        <aside class="trust-card" id="trust-card">
           <h3>Vi skal være tydelige på hvor pengene går.</h3>
           <p>
-            FTRHMN er registrert i Enhetsregisteret og Frivillighetsregisteret, og har egen bankkonto og Vipps. Organisasjonen drives på frivillig basis uten administrasjonskostnader.
-          </p>
-          <div class="trust-divider"></div>
-          <p class="trust-small">
-            Innsamlede midler går uavkortet til TRHM eller til prosjekter som er avtalt med TRHM.
+            FTRHMN er registrert i Enhetsregisteret og Frivillighetsregisteret. 
+            Organisasjonen drives på frivillig basis uten administrasjonskostnader, og innsamlede midler går uavkortet til TRHMs drift i Tanzania.
           </p>
         </aside>
       </div>
