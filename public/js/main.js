@@ -73,9 +73,6 @@
       return;
     }
 
-    // Vipps sin vanlige donasjonslenke åpner Vipps sin egen donasjonsflyt.
-    // Beløpet som velges på nettsiden er derfor bare et gaveforslag.
-    // Donoren må bekrefte beløpet i Vipps.
     vippsButton.href = configuredVippsUrl;
   });
 
