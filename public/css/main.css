@@ -405,6 +405,7 @@ p {
 
 /* Donation card */
 .donate-card {
+  margin-top: 2rem;
   width: 100%;
   padding: 30px;
   color: var(--white);
@@ -433,9 +434,6 @@ p {
   line-height: 1.12;
 }
 
-.donate-card h3 {
-  font-size: 21px;
-}
 
 .donate-card-heading > p:last-child {
   margin: 0;
@@ -1227,6 +1225,9 @@ p {
   }
   .trust-card {
     max-width: 540px;
+  }
+  .donate-card {
+    margin-top: 0;
   }
 }
 
