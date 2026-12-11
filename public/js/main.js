@@ -1,11 +1,11 @@
 (() => {
   const donationOptions = document.querySelectorAll('input[name="belop"]');
-  const customWrap = document.getElementById('custom-amount-wrap');
+  const customRadio = document.getElementById('belop-annet');
   const customInput = document.getElementById('custom-belop');
   const selectedAmount = document.getElementById('selected-amount');
   const vippsButton = document.getElementById('vipps-btn');
 
-  if (!donationOptions.length || !customWrap || !customInput || !selectedAmount || !vippsButton) {
+  if (!donationOptions.length || !customRadio || !customInput || !selectedAmount || !vippsButton) {
     return;
   }
 
@@ -33,8 +33,6 @@
     const selectedOption = getSelectedOption();
     const isCustom = selectedOption && selectedOption.value === 'custom';
 
-    customWrap.hidden = !isCustom;
-
     if (isCustom) {
       const amount = Number(customInput.value);
       selectedAmount.textContent = Number.isSafeInteger(amount) && amount > 0
@@ -49,8 +47,14 @@
   };
 
   donationOptions.forEach((option) => {
-    option.addEventListener('change', updateDonationChoice);
+    option.addEventListener('change', () => {
+      updateDonationChoice();
+      if (option === customRadio) {
+        customInput.focus();
+      }
+    });
   });
+
   customInput.addEventListener('input', updateDonationChoice);
 
   vippsButton.addEventListener('click', (event) => {

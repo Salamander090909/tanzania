@@ -469,14 +469,14 @@ p {
   cursor: pointer;
 }
 
-.amount-option input {
+.amount-option input[type="radio"] {
   position: absolute;
   width: 1px;
   height: 1px;
   opacity: 0;
 }
 
-.amount-option span {
+.amount-option > span {
   min-height: 52px;
   display: flex;
   align-items: center;
@@ -492,90 +492,80 @@ p {
   transition: background 150ms ease, color 150ms ease, border-color 150ms ease;
 }
 
-
-.amount-option span small {
+.amount-option > span small {
   font-size: 11px;
   font-weight: 600;
 }
 
-.amount-option:hover span {
+.amount-option:hover > span {
   border-color: rgba(255, 255, 255, 0.7);
 }
 
-.amount-option input:checked + span {
+.amount-option input[type="radio"]:checked ~ span {
   color: var(--ink);
   background: var(--white);
   border-color: var(--white);
 }
 
-.amount-option input:focus-visible + span {
+.amount-option input[type="radio"]:focus-visible ~ span {
   outline: 3px solid var(--gold);
   outline-offset: 3px;
 }
 
+/* Annet beløp */
 .amount-custom-option {
   grid-column: 1 / -1;
 }
 
-.amount-custom-option span {
+.amount-custom-option > span {
   min-height: 48px;
-  color: rgba(255, 255, 255, 0.9);
   font-size: 13px;
 }
 
-.amount-custom-option input:checked + span {
-  color: var(--ink);
-  background: var(--white);
-  border-style: solid;
+.amount-custom-option .custom-label {
+  color: rgba(255, 255, 255, 0.9);
 }
 
-.custom-amount {
-  margin-top: 13px;
+.amount-custom-option .custom-field {
+  display: none;
+  padding-inline: 18px;
+  cursor: text;
 }
 
-.custom-amount[hidden] {
+.amount-custom-option input[type="radio"]:checked ~ .custom-label {
   display: none;
 }
 
-.custom-amount > label {
-  display: block;
-  margin-bottom: 6px;
-  color: rgba(255, 255, 255, 0.8);
-  font-size: 12px;
-  font-weight: 600;
-}
-
-.custom-input-wrap {
-  min-height: 48px;
+.amount-custom-option input[type="radio"]:checked ~ .custom-field {
   display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 0 15px;
-  color: var(--ink);
-  background: var(--white);
-  border: 1px solid var(--white);
-  border-radius: 999px;
 }
 
-.custom-input-wrap input {
-  width: 100%;
+.custom-field input {
+  flex: 1;
   min-width: 0;
-  padding: 10px 0;
+  padding: 8px 0;
   color: var(--ink);
   background: transparent;
   border: 0;
   outline: 0;
   font-size: 15px;
+  font-weight: 700;
+  text-align: right;
+}
+
+.custom-field input::placeholder {
+  color: var(--muted);
   font-weight: 600;
 }
 
-.custom-input-wrap input:focus-visible {
-  outline: 0;
+.custom-field input::-webkit-outer-spin-button,
+.custom-field input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
 }
 
-.custom-input-wrap span {
-  font-size: 13px;
-  font-weight: 700;
+.custom-field small {
+  flex: none;
 }
 
 .selected-amount {

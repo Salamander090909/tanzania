@@ -64,26 +64,24 @@
                   <input type="radio" name="belop" value="500">
                   <span>500 <small>kr</small></span>
                 </label>
+
                 <label class="amount-option amount-custom-option">
                   <input type="radio" name="belop" value="custom" id="belop-annet">
-                  <span>Annet beløp</span>
+                  <span class="custom-label">Annet beløp</span>
+                  <span class="custom-field">
+                    <input
+                      type="number"
+                      id="custom-belop"
+                      min="1"
+                      max="1000000"
+                      step="1"
+                      inputmode="numeric"
+                      placeholder="Beløp"
+                      aria-label="Skriv inn ønsket beløp i kroner"
+                    >
+                    <small>kr</small>
+                  </span>
                 </label>
-              </div>
-    
-              <div class="custom-amount" id="custom-amount-wrap" hidden>
-                <label for="custom-belop">Skriv inn ønsket beløp</label>
-                <div class="custom-input-wrap">
-                  <input
-                    type="number"
-                    id="custom-belop"
-                    min="1"
-                    max="1000000"
-                    step="1"
-                    inputmode="numeric"
-                    placeholder="For eksempel 750"
-                  >
-                  <span>kr</span>
-                </div>
               </div>
             </fieldset>
     
