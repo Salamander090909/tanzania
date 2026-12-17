@@ -682,10 +682,15 @@ p {
 
 .intro-copy h2, .section-heading h2, .about-copy h2 {
   margin-bottom: 22px;
+  margin-top: 0;
   color: var(--ink);
   font-size: clamp(2.35rem, 4vw, 3.7rem);
   font-weight: 800;
   line-height: 1.08;
+}
+
+.intro-copy h2 {
+  margin-top: 0;
 }
 
 .intro-copy p:not(.eyebrow) {
