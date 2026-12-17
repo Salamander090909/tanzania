@@ -641,6 +641,7 @@ p {
 
 .intro-section {
   background: var(--paper);
+  padding: 50px;
 }
 
 .intro-grid {
@@ -691,6 +692,7 @@ p {
 
 .intro-copy h2 {
   margin-top: 0;
+  font-size: 35px;
 }
 
 .intro-copy p:not(.eyebrow) {
@@ -1070,11 +1072,19 @@ p {
 
 /* Footer partial */
 .site-footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
   padding: 34px 0;
   color: rgba(255, 255, 255, 0.7);
   background: #0a2026;
   font-size: 12px;
 }
+
+.border {
+  border: 1px solid white;
+}
+
 
 .site-footer p {
   margin: 0 0 5px;
