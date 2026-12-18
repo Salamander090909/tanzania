@@ -771,9 +771,11 @@ p {
   color: #b45a3f;
 }
 
+/* Ingen sidepadding her: .container styrer bredden, slik at seksjonen
+   flukter med resten av siden. */
 .intro-section {
   background: var(--paper);
-  padding: 50px;
+  padding-block: 50px;
 }
 
 .intro-grid {
