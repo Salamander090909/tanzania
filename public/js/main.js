@@ -96,3 +96,19 @@ if (copyBtn) {
     }
   });
 }
+// Navbar: glass over hero, hvit med skygge etter hero
+(() => {
+  const header = document.querySelector('.site-header');
+  const hero = document.querySelector('.hero');
+  if (!header || !hero) return;
+
+  const update = () => {
+    const offset = header.offsetHeight;
+    const passedHero = hero.getBoundingClientRect().bottom <= offset;
+    header.classList.toggle('is-scrolled', passedHero);
+  };
+
+  update();
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+})();
