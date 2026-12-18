@@ -112,3 +112,42 @@ if (copyBtn) {
   window.addEventListener('scroll', update, { passive: true });
   window.addEventListener('resize', update);
 })();
+
+// Mobilmeny (hamburger): glir ned ovenfra
+(() => {
+  const header = document.querySelector('.site-header');
+  const toggle = document.getElementById('nav-toggle');
+  const menu = document.getElementById('mobile-menu');
+  if (!header || !toggle || !menu) return;
+
+  const setOpen = (open) => {
+    header.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Lukk meny' : 'Åpne meny');
+  };
+
+  const isOpen = () => toggle.getAttribute('aria-expanded') === 'true';
+
+  toggle.addEventListener('click', () => setOpen(!isOpen()));
+
+  menu.addEventListener('click', (event) => {
+    if (event.target.closest('a')) setOpen(false);
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && isOpen()) {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+
+  const desktop = window.matchMedia('(min-width: 781px)');
+  const onChange = (event) => {
+    if (event.matches) setOpen(false);
+  };
+  if (typeof desktop.addEventListener === 'function') {
+    desktop.addEventListener('change', onChange);
+  } else {
+    desktop.addListener(onChange);
+  }
+})();

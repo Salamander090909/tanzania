@@ -233,22 +233,125 @@ p {
   color: black;
 }
 
-.main-nav .nav-donate {
+.nav-donate {
   display: inline-flex;
   align-items: center;
   gap: 10px;
   padding: 12px 19px;
-  color: white;
+  color: var(--white);
   background: var(--orange);
   border-radius: 999px;
 }
 
-.main-nav .nav-donate:hover {
+.site-header .nav-donate,
+.site-header .nav-donate:hover,
+.site-header .nav-donate:focus,
+.site-header .nav-donate:visited,
+.site-header .main-nav .nav-donate,
+.site-header.is-scrolled .main-nav .nav-donate,
+.site-header .mobile-menu .nav-donate {
+  color: var(--white);
+}
+
+.nav-donate:hover {
   background: var(--orange-dark);
 }
 
-.main-nav .nav-donate span {
+.nav-donate span {
   font-size: 17px;
+}
+
+/* Hamburger */
+.nav-toggle {
+  display: none;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  place-items: center;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.nav-toggle-bars {
+  display: grid;
+  gap: 5px;
+  width: 22px;
+}
+
+.nav-toggle-bars span {
+  display: block;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transition: transform 220ms ease, opacity 160ms ease;
+}
+
+.nav-toggle[aria-expanded="true"] .nav-toggle-bars span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.nav-toggle[aria-expanded="true"] .nav-toggle-bars span:nth-child(2) {
+  opacity: 0;
+}
+
+.nav-toggle[aria-expanded="true"] .nav-toggle-bars span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* Mobilmeny som kommer inn ovenfra */
+.mobile-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 320ms ease;
+}
+
+.site-header.menu-open .mobile-menu {
+  max-height: 420px;
+}
+
+/* Bakgrunn og innhold glir ned sammen, klippet av .mobile-menu */
+.mobile-menu-inner {
+  display: grid;
+  gap: 6px;
+  padding-block: 18px 24px;
+  padding-inline: max(20px, calc((100% - var(--container)) / 2));
+  background: var(--white);
+  box-shadow: 0 18px 30px rgba(0, 0, 0, 0.16);
+  transform: translateY(-100%);
+  transition: transform 320ms ease;
+}
+
+.site-header.menu-open .mobile-menu-inner {
+  transform: translateY(0);
+}
+
+.mobile-menu-inner .mobile-donate {
+  justify-content: center;
+  margin-bottom: 10px;
+  padding: 15px 19px;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.mobile-menu-inner a:not(.mobile-donate) {
+  padding: 13px 4px;
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+}
+
+.mobile-menu-inner a:not(.mobile-donate):last-child {
+  border-bottom: 0;
 }
 
 /* Hero */
@@ -668,9 +771,11 @@ p {
   color: #b45a3f;
 }
 
+/* Ingen sidepadding her: .container styrer bredden, slik at seksjonen
+   flukter med resten av siden. */
 .intro-section {
   background: var(--paper);
-  padding: 50px;
+  padding-block: 50px;
 }
 
 .intro-grid {
@@ -717,11 +822,14 @@ p {
   font-size: clamp(2.35rem, 4vw, 3.7rem);
   font-weight: 800;
   line-height: 1.08;
+  overflow-wrap: break-word;
 }
 
+/* Lang overskrift: skalerer ned på smale skjermer i stedet for å bli
+   mange linjer høy. */
 .intro-copy h2 {
   margin-top: 0;
-  font-size: 35px;
+  font-size: clamp(1.65rem, 4.4vw, 2.2rem);
 }
 
 .intro-copy p:not(.eyebrow) {
@@ -1169,14 +1277,13 @@ p {
     min-height: 78px;
   }
   .main-nav {
-    gap: 17px;
-  }
-  .main-nav > a:not(.nav-donate) {
     display: none;
   }
-  .main-nav .nav-donate {
-    padding: 10px 15px;
-    font-size: 12px;
+  .nav-toggle {
+    display: grid;
+  }
+  .mobile-menu {
+    display: block;
   }
   .hero {
     min-height: auto;
@@ -1225,7 +1332,10 @@ p {
     aspect-ratio: 1.4 / 1;
   }
   .intro-copy h2, .section-heading h2, .about-copy h2 {
-    font-size: clamp(2.3rem, 7vw, 3.3rem);
+    font-size: clamp(2.1rem, 6vw, 2.9rem);
+  }
+  .intro-copy h2 {
+    font-size: clamp(1.65rem, 4.6vw, 2.3rem);
   }
   .focus-strip {
     margin-top: 60px;
@@ -1280,9 +1390,12 @@ p {
   .brand-name small {
     font-size: 9px;
   }
-  .main-nav .nav-donate {
-    padding: 9px 12px;
-    font-size: 11px;
+  .nav-toggle {
+    width: 42px;
+    height: 42px;
+  }
+  .mobile-menu-inner {
+    padding-inline: 16px;
   }
   .hero-layout {
     padding-top: 122px;
@@ -1342,7 +1455,10 @@ p {
     font-size: 9px;
   }
   .intro-copy h2, .section-heading h2, .about-copy h2 {
-    font-size: 2.35rem;
+    font-size: 2.05rem;
+  }
+  .intro-copy h2 {
+    font-size: 1.65rem;
   }
   .focus-strip {
     gap: 15px 8px;
@@ -1373,7 +1489,7 @@ p {
     gap: 32px;
   }
   .visit-copy h2 {
-    font-size: 2.55rem;
+    font-size: 2.2rem;
   }
   .visit-card {
     width: min(100%, 280px);
@@ -1390,7 +1506,7 @@ p {
     padding-block: 72px;
   }
   .closing-section h2 {
-    font-size: 2.55rem;
+    font-size: 2.2rem;
   }
 }
 
