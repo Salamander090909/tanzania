@@ -1313,13 +1313,14 @@ p {
 .article-date {
   position: absolute;
   top: 12px;
-  right: 16px;
-  color: var(--white);
-  font-size: 14px;
+  right: 12px;
+  padding: 4px 11px;
+  color: #000;
+  background: var(--white);
+  border-radius: 8px;
+  font-size: 13px;
   font-weight: 700;
   line-height: 1.5;
-  /* Myk skygge, så datoen er lesbar på lyse bilder */
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55), 0 0 12px rgba(0, 0, 0, 0.45);
 }
 
 /* Uten bilde står datoen som vanlig tekst over tittelen */
@@ -1327,9 +1328,10 @@ p {
   position: static;
   display: block;
   margin-bottom: 10px;
-  color: var(--ink-soft);
+  padding: 0;
+  color: #000;
+  background: none;
   text-align: right;
-  text-shadow: none;
 }
 
 /* Vanlige artikler */
