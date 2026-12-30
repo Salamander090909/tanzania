@@ -125,25 +125,17 @@ p {
   box-shadow: 0 2px 14px rgba(0, 0, 0, 0.12);
 }
 
-.site-header .brand,
-.site-header .brand-name small,
 .site-header .main-nav a:not(.nav-donate) {
   color: var(--white);
   transition: color 220ms ease;
 }
 
-.site-header.is-scrolled .brand,
-.site-header.is-scrolled .brand-name small,
 .site-header.is-scrolled .main-nav a:not(.nav-donate) {
   color: var(--ink);
 }
 
 .site-header.is-scrolled .nav-toggle {
   color: var(--ink);
-}
-
-.site-header .brand-symbol {
-  color: inherit;
 }
 
 .les-mer {
@@ -178,45 +170,14 @@ p {
 
 .brand {
   display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  color: black;
-  text-decoration: none;
   flex-shrink: 0;
 }
 
-.brand-symbol {
-  width: 44px;
-  height: 44px;
-  display: grid;
-  place-items: center;
-  border: 2px solid var(--orange);
+.brand-logo {
+  width: 72px;
+  height: 72px;
+  display: block;
   border-radius: 50%;
-  color: black;
-  font-family: var(--display);
-  font-size: 23px;
-  font-weight: 800;
-  line-height: 1;
-}
-
-.brand-name {
-  display: grid;
-  line-height: 1.12;
-}
-
-.brand-name strong {
-  font-family: var(--display);
-  font-size: 13px;
-  letter-spacing: 0.11em;
-}
-
-.brand-name small {
-  margin-top: 4px;
-  color: black;
-  font-size: 11px;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .main-nav {
@@ -1812,19 +1773,9 @@ p {
     min-height: 70px;
     gap: 10px;
   }
-  .brand {
-    gap: 9px;
-  }
-  .brand-symbol {
-    width: 36px;
-    height: 36px;
-    font-size: 19px;
-  }
-  .brand-name strong {
-    font-size: 10px;
-  }
-  .brand-name small {
-    font-size: 9px;
+  .brand-logo {
+    width: 62px;
+    height: 62px;
   }
   .nav-toggle {
     width: 42px;
