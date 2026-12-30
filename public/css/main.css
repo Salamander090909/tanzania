@@ -30,10 +30,6 @@ html {
 }
 
 body {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
-  min-height: 100svh;
   margin: 0;
   color: var(--ink);
   background: var(--paper);
@@ -41,11 +37,6 @@ body {
   font-size: 16px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
-}
-
-/* Holder footeren nederst på sider med lite innhold */
-main {
-  flex: 1 0 auto;
 }
 
 body, button, input {
@@ -118,7 +109,7 @@ p {
   left: 0;
   width: 100%;
   color: var(--white);
-  background: rgba(0, 0, 0, 0.26);
+  background: rgba(255, 255, 255, 0.26);
   -webkit-backdrop-filter: blur(14px);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
