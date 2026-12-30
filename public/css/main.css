@@ -169,6 +169,7 @@ p {
 }
 
 .brand {
+  position: relative;
   display: inline-flex;
   flex-shrink: 0;
 }
@@ -177,6 +178,23 @@ p {
   width: auto;
   height: 72px;
   display: block;
+}
+
+/* Hvite bokstaver på gjennomsiktig meny, svarte når menyen er hvit */
+.brand-logo-light {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.brand-logo-dark,
+.brand-logo-light {
+  transition: opacity 220ms ease;
+}
+
+.site-header:not(.is-scrolled) .brand-logo-dark,
+.site-header.is-scrolled .brand-logo-light {
+  opacity: 0;
 }
 
 .main-nav {
