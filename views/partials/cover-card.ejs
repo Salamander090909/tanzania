@@ -1,0 +1,15 @@
+<a class="cover-card<%= locals.main ? ' cover-card-main' : '' %>" href="<%= artikkel.url %>">
+  <% if (artikkel.bilde) { %>
+  <img src="<%= artikkel.bilde %>" alt="">
+  <% } %>
+  <div class="cover-card-text">
+    <% if (artikkel.kategori) { %>
+    <span class="article-category"><%= artikkel.kategori %></span>
+    <% } %>
+    <h2><%= artikkel.tittel %></h2>
+    <% if (locals.main) { %>
+    <p><%= artikkel.ingress %></p>
+    <% } %>
+    <time class="article-date" datetime="<%= artikkel.dato %>"><%= artikkel.datoTekst %></time>
+  </div>
+</a>

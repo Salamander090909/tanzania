@@ -1,0 +1,51 @@
+<%- include("./partials/head.ejs") %>
+<body>
+  <%- include("./partials/nav.ejs", { solid: !artikkel.bilde }) %>
+
+  <main id="main">
+    <% if (artikkel.bilde) { %>
+    <div class="article-hero">
+      <img src="<%= artikkel.bilde %>" alt="<%= artikkel.bildebeskrivelse %>">
+    </div>
+    <% } %>
+
+    <!-- ARTIKKEL -->
+    <article class="container article<%= artikkel.bilde ? '' : ' article-no-image' %>">
+      <a class="article-back" href="/artikler">Alle artikler</a>
+
+      <h1><%= artikkel.tittel %></h1>
+      <% if (artikkel.ingress) { %>
+      <p class="article-lead"><%= artikkel.ingress %></p>
+      <% } %>
+      <p class="article-byline">
+        <% if (artikkel.forfatter) { %>Av <%= artikkel.forfatter %><% } %><% if (artikkel.forfatter && artikkel.dato) { %>, <% } %><time datetime="<%= artikkel.dato %>"><%= artikkel.datoTekst %></time>
+      </p>
+
+      <div class="article-body">
+        <%- artikkel.html %>
+      </div>
+
+      <aside class="article-support">
+        <p>Vil du støtte helsearbeidet i Mwanza?</p>
+        <a class="button button-orange" href="/#stott-oss">Gi en gave</a>
+      </aside>
+    </article>
+
+    <% if (flere.length) { %>
+    <!-- FLERE ARTIKLER -->
+    <div class="more-articles">
+      <section class="container articles-list" aria-labelledby="more-title">
+        <h2 id="more-title">Les også</h2>
+        <div class="article-grid">
+          <% flere.forEach((artikkel) => { %>
+          <%- include("./partials/article-card.ejs", { artikkel }) %>
+          <% }) %>
+        </div>
+      </section>
+    </div>
+    <% } %>
+  </main>
+
+  <%- include("./partials/footer.ejs") %>
+</body>
+</html>

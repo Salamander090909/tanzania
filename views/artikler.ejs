@@ -1,0 +1,45 @@
+<%- include("./partials/head.ejs") %>
+<body>
+  <%- include("./partials/nav.ejs", { solid: true }) %>
+
+  <main id="main" class="articles-page">
+    <div class="container">
+      <div class="articles-heading">
+        <h1>Artikler</h1>
+        <p>Les om arbeidet til TRHM i Mwanza, og om hva vi gjør i Norge for å støtte det.</p>
+      </div>
+
+      <% if (hovedsak) { %>
+      <!-- HOVEDSAK OG FREMHEVEDE -->
+      <div class="articles-top<%= fremhevet.length ? ' has-featured' : '' %>">
+        <%- include("./partials/cover-card.ejs", { artikkel: hovedsak, main: true }) %>
+
+        <% if (fremhevet.length) { %>
+        <div class="articles-featured">
+          <% fremhevet.forEach((artikkel) => { %>
+          <%- include("./partials/cover-card.ejs", { artikkel }) %>
+          <% }) %>
+        </div>
+        <% } %>
+      </div>
+      <% } else { %>
+      <p>Det er ingen artikler her ennå. <a href="/">Gå til forsiden</a></p>
+      <% } %>
+
+      <% if (vanlige.length) { %>
+      <!-- VANLIGE ARTIKLER -->
+      <section class="articles-list" aria-labelledby="list-title">
+        <h2 id="list-title">Flere artikler</h2>
+        <div class="article-grid">
+          <% vanlige.forEach((artikkel) => { %>
+          <%- include("./partials/article-card.ejs", { artikkel }) %>
+          <% }) %>
+        </div>
+      </section>
+      <% } %>
+    </div>
+  </main>
+
+  <%- include("./partials/footer.ejs") %>
+</body>
+</html>

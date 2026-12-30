@@ -99,7 +99,7 @@ if (copyBtn) {
 // Navbar: glass over hero, hvit med skygge etter hero
 (() => {
   const header = document.querySelector('.site-header');
-  const hero = document.querySelector('.hero');
+  const hero = document.querySelector('.hero, .article-hero');
   if (!header || !hero) return;
 
   const update = () => {
