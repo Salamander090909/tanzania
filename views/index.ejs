@@ -1,47 +1,6 @@
 <%- include("./partials/head.ejs") %>
 <body>
-  <a class="skip-link" href="#main">Hopp til innhold</a>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="/" aria-label="Friends of Tanzania Rural Health Movement Norway">
-        <span class="brand-name">
-          <strong>FRIENDS OF TRHM</strong>
-          <small>Norway</small>
-        </span>
-      </a>
-
-      <nav class="main-nav" aria-label="Hovedmeny">
-        <a href="#prosjekter">Arbeidet</a>
-        <a href="#om-oss">Om oss</a>
-        <a class="nav-donate" href="#stott-oss">Støtt arbeidet</a>
-      </nav>
-
-      <button
-        class="nav-toggle"
-        id="nav-toggle"
-        type="button"
-        aria-label="Åpne meny"
-        aria-expanded="false"
-        aria-controls="mobile-menu"
-      >
-        <span class="nav-toggle-bars" aria-hidden="true">
-          <span></span>
-          <span></span>
-          <span></span>
-        </span>
-      </button>
-    </div>
-
-    <div class="mobile-menu" id="mobile-menu">
-      <nav class="mobile-menu-inner" aria-label="Mobilmeny">
-        <a class="nav-donate mobile-donate" href="#stott-oss">Støtt arbeidet</a>
-        <a href="#prosjekter">Arbeidet</a>
-        <a href="#reisen">Reisen</a>
-        <a href="#om-oss">Om oss</a>
-      </nav>
-    </div>
-  </header>
+  <%- include("./partials/nav.ejs") %>
 
   <main id="main">
     <!-- HERO / DONASJON -->

@@ -1,7 +1,6 @@
 ---
 tittel: Helsehjelp til barn som lever på gata
 ingress: Street Medicine gir barn i Mwanza sårbehandling, mat og noen å snakke med.
-kategori: Gatebarn
 dato: 2026-12-12
 forfatter: Friends of TRHM
 bilde: gatebarn.jpg

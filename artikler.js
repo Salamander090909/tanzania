@@ -46,7 +46,6 @@ const lesFil = (filnavn) => {
     url: `/artikler/${encodeURIComponent(slug)}`,
     tittel: felter.tittel,
     ingress: felter.ingress || "",
-    kategori: felter.kategori || "",
     forfatter: felter.forfatter || "",
     bilde: felter.bilde ? `/img/${encodeURIComponent(felter.bilde)}` : "",
     bildebeskrivelse: felter.bildebeskrivelse || "",

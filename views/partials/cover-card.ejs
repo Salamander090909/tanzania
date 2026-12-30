@@ -2,14 +2,13 @@
   <% if (artikkel.bilde) { %>
   <img src="<%= artikkel.bilde %>" alt="">
   <% } %>
+  <% if (artikkel.dato) { %>
+  <time class="article-date" datetime="<%= artikkel.dato %>"><%= artikkel.datoTekst %></time>
+  <% } %>
   <div class="cover-card-text">
-    <% if (artikkel.kategori) { %>
-    <span class="article-category"><%= artikkel.kategori %></span>
-    <% } %>
     <h2><%= artikkel.tittel %></h2>
     <% if (locals.main) { %>
     <p><%= artikkel.ingress %></p>
     <% } %>
-    <time class="article-date" datetime="<%= artikkel.dato %>"><%= artikkel.datoTekst %></time>
   </div>
 </a>

@@ -1,7 +1,6 @@
 ---
 tittel: Derfor startet vi Friends of TRHM Norway
 ingress: Da flere ville bli med til Mwanza, trengte vi en norsk organisasjon som kunne samle inn penger.
-kategori: Om oss
 dato: 2026-11-15
 forfatter: Friends of TRHM
 bilde:

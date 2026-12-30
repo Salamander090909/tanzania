@@ -1,7 +1,6 @@
 ---
 tittel: 13 nordmenn reiser til Mwanza i mars
 ingress: I åtte dager skal vi være på klinikken, levere medisinsk utstyr og jobbe sammen med TRHM.
-kategori: Reisen
 dato: 2026-12-20
 forfatter: Friends of TRHM
 bilde: 20240302_101612.jpg

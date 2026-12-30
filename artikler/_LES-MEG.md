@@ -13,7 +13,6 @@ Hver fil i denne mappen er én artikkel. Filer som starter med `_` vises ikke p�
 ---
 tittel: Tittelen på artikkelen
 ingress: Én eller to setninger som oppsummerer saken.
-kategori: Klinikken
 dato: 2027-03-15
 forfatter: Friends of TRHM
 bilde: bil.jpg

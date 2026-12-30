@@ -1,7 +1,6 @@
 ---
 tittel: Dette er Bisou Bailey-klinikken
 ingress: Klinikken i Nyasaka tilbyr legetime, laboratorium, apotek og ultralyd.
-kategori: Klinikken
 dato: 2026-12-05
 forfatter: Friends of TRHM
 bilde: bil.jpg

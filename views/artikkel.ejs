@@ -11,15 +11,20 @@
 
     <!-- ARTIKKEL -->
     <article class="container article<%= artikkel.bilde ? '' : ' article-no-image' %>">
-      <a class="article-back" href="/artikler">Alle artikler</a>
+      <div class="article-top">
+        <a href="/artikler">Alle artikler</a>
+        <% if (artikkel.dato) { %>
+        <time datetime="<%= artikkel.dato %>"><%= artikkel.datoTekst %></time>
+        <% } %>
+      </div>
 
       <h1><%= artikkel.tittel %></h1>
       <% if (artikkel.ingress) { %>
       <p class="article-lead"><%= artikkel.ingress %></p>
       <% } %>
-      <p class="article-byline">
-        <% if (artikkel.forfatter) { %>Av <%= artikkel.forfatter %><% } %><% if (artikkel.forfatter && artikkel.dato) { %>, <% } %><time datetime="<%= artikkel.dato %>"><%= artikkel.datoTekst %></time>
-      </p>
+      <% if (artikkel.forfatter) { %>
+      <p class="article-byline">Av <%= artikkel.forfatter %></p>
+      <% } %>
 
       <div class="article-body">
         <%- artikkel.html %>

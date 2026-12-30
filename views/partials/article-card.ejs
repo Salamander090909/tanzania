@@ -1,11 +1,10 @@
-<a class="article-card" href="<%= artikkel.url %>">
+<a class="article-card<%= artikkel.bilde ? '' : ' article-card-no-image' %>" href="<%= artikkel.url %>">
   <% if (artikkel.bilde) { %>
   <img src="<%= artikkel.bilde %>" alt="" loading="lazy">
   <% } %>
-  <% if (artikkel.kategori) { %>
-  <span class="article-category"><%= artikkel.kategori %></span>
+  <% if (artikkel.dato) { %>
+  <time class="article-date" datetime="<%= artikkel.dato %>"><%= artikkel.datoTekst %></time>
   <% } %>
   <h3><%= artikkel.tittel %></h3>
   <p><%= artikkel.ingress %></p>
-  <time class="article-date" datetime="<%= artikkel.dato %>"><%= artikkel.datoTekst %></time>
 </a>

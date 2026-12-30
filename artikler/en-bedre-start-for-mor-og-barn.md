@@ -1,7 +1,6 @@
 ---
 tittel: En bedre start for mor og barn
 ingress: Helsestasjonen følger opp familier fra svangerskapet og videre gjennom barnets første tid.
-kategori: Helsestasjon
 dato: 2026-11-21
 forfatter: Friends of TRHM
 bilde: gatebarnNærBild.jpg
