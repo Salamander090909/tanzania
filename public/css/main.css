@@ -174,10 +174,9 @@ p {
 }
 
 .brand-logo {
-  width: 72px;
+  width: auto;
   height: 72px;
   display: block;
-  border-radius: 50%;
 }
 
 .main-nav {
@@ -1774,7 +1773,7 @@ p {
     gap: 10px;
   }
   .brand-logo {
-    width: 62px;
+    width: auto;
     height: 62px;
   }
   .nav-toggle {
