@@ -7,7 +7,7 @@
   <title><%= title %></title>
   <meta name="description" content="<%= description %>">
   <link rel="canonical" href="https://friendsoftrhm.com<%= path %>">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="<%= locals.noindex ? 'noindex, follow' : 'index, follow' %>">
   <meta name="theme-color" content="#ffffff">
 
   <meta property="og:type" content="website">
@@ -16,7 +16,7 @@
   <meta property="og:title" content="<%= title %>">
   <meta property="og:description" content="<%= description %>">
   <meta property="og:url" content="https://friendsoftrhm.com<%= path %>">
-  <meta property="og:image" content="https://friendsoftrhm.com<%= locals.image || '/img/logo.jpg' %>">
+  <meta property="og:image" content="https://friendsoftrhm.com<%= locals.image || '/img/deling.jpg' %>">
   <meta property="og:image:alt" content="<%= locals.image ? locals.imageAlt : 'Logoen til Friends of TRHM' %>">
   <meta name="twitter:card" content="summary_large_image">
 
