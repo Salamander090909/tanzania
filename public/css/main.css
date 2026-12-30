@@ -1318,12 +1318,8 @@ p {
   font-size: 14px;
   font-weight: 700;
   line-height: 1.5;
-  /* Mørk kant rundt bokstavene, så datoen er lesbar på lyse bilder */
-  text-shadow:
-    -1px -1px 0 #000, 0 -1px 0 #000, 1px -1px 0 #000,
-    -1px 0 0 #000, 1px 0 0 #000,
-    -1px 1px 0 #000, 0 1px 0 #000, 1px 1px 0 #000,
-    0 0 6px rgba(0, 0, 0, 0.6);
+  /* Myk skygge, så datoen er lesbar på lyse bilder */
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55), 0 0 12px rgba(0, 0, 0, 0.45);
 }
 
 /* Uten bilde står datoen som vanlig tekst over tittelen */
